@@ -1,0 +1,53 @@
+# ==========================================
+# Anti運作區 (anti-workspace) .gitignore
+# ==========================================
+
+# 1. 敏感資訊與金鑰（嚴禁提交至公開倉庫）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*service-account*.json
+*credentials*.json
+secrets/
+
+# 2. 本機與作業系統暫存檔
+Thumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# 3. 編輯器與 IDE 本機設定
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+
+# 4. Python 環境與快取
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+
+# 5. Node.js 相依套件與建置暫存
+node_modules/
+.cache/
+.parcel-cache/
+.next/
+npm-debug.log*
+yarn-error.log*
